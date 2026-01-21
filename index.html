@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - [Votre Prénom Nom]</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 1px solid #30363d;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            color: #58a6ff;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #8b949e;
+            margin-bottom: 20px;
+        }
+        
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-links a {
+            color: #58a6ff;
+            text-decoration: none;
+            border: 1px solid #30363d;
+            padding: 10px 20px;
+            border-radius: 6px;
+            transition: all 0.3s;
+        }
+        
+        .contact-links a:hover {
+            background-color: #1a5fb4;
+            color: white;
+        }
+        
+        section {
+            margin-bottom: 50px;
+            padding: 20px;
+            background-color: #161b22;
+            border-radius: 10px;
+            border: 1px solid #30363d;
+        }
+        
+        h2 {
+            color: #58a6ff;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        h3 {
+            color: #79c0ff;
+            margin: 15px 0 10px;
+        }
+        
+        ul {
+            list-style-type: none;
+            padding-left: 20px;
+        }
+        
+        ul li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        ul li:before {
+            content: "▸";
+            color: #58a6ff;
+            position: absolute;
+            left: 0;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .project-card {
+            background-color: #21262d;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #58a6ff;
+        }
+        
+        .project-card a {
+            color: #58a6ff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .project-card a:hover {
+            text-decoration: underline;
+        }
+        
+        .tech-tag {
+            display: inline-block;
+            background-color: #1a5fb4;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin: 5px 5px 5px 0;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            border-top: 1px solid #30363d;
+            color: #8b949e;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .contact-links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .contact-links a {
+                width: 80%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>[Votre Prénom Nom]</h1>
+        <p class="tagline">Étudiant ingénieur en systèmes de communication et sécurité informatique</p>
+        <p>Passionné par les réseaux, la cybersécurité et le développement</p>
+        
+        <div class="contact-links">
+            <a href="mailto:votre.email@academique.fr">📧 Email</a>
+            <a href="https://linkedin.com/in/votreprofil" target="_blank">💼 LinkedIn</a>
+            <a href="https://github.com/votre-username" target="_blank">🐱 GitHub</a>
+            <a href="https://votre-username.github.io/cv.pdf" target="_blank">📄 CV PDF</a>
+        </div>
+    </header>
+    
+    <main>
+        <section id="about">
+            <h2>👨‍🎓 À propos</h2>
+            <p>Je suis actuellement en première année du cycle d'ingénieur en systèmes de communication et sécurité informatique. Passionné par la technologie, je me spécialise dans les réseaux et la sécurité, avec un intérêt particulier pour les certifications Cisco et les pratiques de sécurisation des systèmes.</p>
+            <p>Mon objectif est d'acquérir une expérience pratique lors d'un stage d'initiation pour appliquer mes connaissances théoriques et développer mes compétences en environnement professionnel.</p>
+        </section>
+        
+        <section id="skills">
+            <h2>🛠️ Compétences techniques</h2>
+            
+            <h3>Réseaux & Sécurité</h3>
+            <ul>
+                <li>Architecture réseau TCP/IP, VLANs, routage</li>
+                <li>Configuration d'équipements Cisco (Packet Tracer)</li>
+                <li>Principes de sécurité : authentification, chiffrement, pare-feu</li>
+                <li>Analyse de paquets avec Wireshark</li>
+            </ul>
+            
+            <h3>Développement & Systèmes</h3>
+            <ul>
+                <li>Langages : Python, HTML/CSS, JavaScript (basique)</li>
+                <li>Systèmes d'exploitation : Linux (Ubuntu, Kali), Windows Server</li>
+                <li>Outils : Git, VirtualBox, Docker (initiation)</li>
+                <li>Bases de données : MySQL, SQLite</li>
+            </ul>
+        </section>
+        
+        <section id="projects">
+            <h2>🚀 Projets & Certifications</h2>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Labs Cisco Networking</h3>
+                    <p>Configurations réseau avancées avec Packet Tracer : VLANs, OSPF, ACLs, NAT.</p>
+                    <div>
+                        <span class="tech-tag">Cisco</span>
+                        <span class="tech-tag">Packet Tracer</span>
+                        <span class="tech-tag">Réseau</span>
+                    </div>
+                    <p><a href="https://github.com/votre-username/cisco-networking-labs" target="_blank">Voir le dépôt →</a></p>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Scripts de sécurité Python</h3>
+                    <p>Collection d'outils pour l'analyse de sécurité : scan de ports, analyse de logs.</p>
+                    <div>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Sécurité</span>
+                        <span class="tech-tag">Automatisation</span>
+                    </div>
+                    <p><a href="https://github.com/votre-username/security-learning" target="_blank">Voir le dépôt →</a></p>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Certifications en cours</h3>
+                    <p>Préparation active aux certifications : CCST Cybersecurity, Linux Essentials, SC-900.</p>
+                    <div>
+                        <span class="tech-tag">Cisco</span>
+                        <span class="tech-tag">Linux</span>
+                        <span class="tech-tag">Microsoft</span>
+                    </div>
+                    <p><a href="#certifications">En savoir plus →</a></p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="certifications">
+            <h2>🏆 Certifications</h2>
+            <ul>
+                <li><strong>CCST Cybersecurity (Cisco)</strong> - En cours de préparation</li>
+                <li><strong>Linux Essentials (LPI)</strong> - En cours de préparation</li>
+                <li><strong>Microsoft Security Fundamentals (SC-900)</strong> - En cours de préparation</li>
+                <li><strong>Introduction to Cybersecurity (Cisco NetAcad)</strong> - Obtenue</li>
+                <li><strong>Networking Essentials (Cisco NetAcad)</strong> - Obtenue</li>
+            </ul>
+        </section>
+        
+        <section id="education">
+            <h2>🎓 Formation</h2>
+            <h3>Cycle d'ingénieur en systèmes de communication et sécurité informatique</h3>
+            <p>1ère année - [Nom de votre école/université]</p>
+            <p><strong>Cours principaux</strong> : Architecture réseau, Sécurité des systèmes, Administration Linux, Programmation, Mathématiques pour l'ingénieur</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>© 2024 [Votre Prénom Nom]. Tous droits réservés.</p>
+        <p>Dernière mise à jour : Janvier 2024</p>
+        <p>Ce site est hébergé sur GitHub Pages et a été conçu avec HTML/CSS.</p>
+    </footer>
+</body>
+</html>
